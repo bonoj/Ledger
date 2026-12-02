@@ -152,3 +152,31 @@ The independent replays were costly in elapsed time but worthwhile: they tested 
 
 There is no evidence that 25 minutes is an optimum, that a shorter turn would be inferior, or that a longer turn would yield more value. A quick decisive experiment may be an excellent turn. A long stalled turn may be a failure.
 
+## 9. Lessons for Conjoiner
+
+The existing practice already contains a working combination: a meaningful unresolved question, bounded human authorization, a persistent technical substrate, composable capabilities, executable tests, independent observation, and a clear stopping point. The model can pursue that question without requiring repeated micro-authorizations; the human can steer again after a complete useful increment.
+
+Durable checkpoints remain useful for recovery. They need not become conversational milestones or separate acceptance rituals. Preserve the distinction between an internal evidence boundary and the conclusion of a turn.
+
+The failed aside also illustrates the danger of making the apparatus its own objective. We wanted to understand how to sustain useful work, but the procedure temporarily displaced the work. Returning to the scientific question yielded both scientific progress and better evidence about the apparatus.
+
+No new harness, scheduler, standing authorization, artificial minimum duration, or quota-avoidance mechanism follows from this observation. If future matched comparisons become worthwhile, compare naturally bounded workloads under ordinary supported configurations, record known effort and work products, separate unique experiments from retries/replays, and keep client display time distinct from remote evidence. Negative and short results belong in the record too. Do not burden the human with routine telemetry or make research continuation contingent upon it.
+
+## 10. Disposition
+
+The retrospective belongs in Ledger, downstream of the work. It is descriptive, not operational authority. Sylva remains open for ordinary scientific continuation. The retired pilot and timing records in Abyss are historical evidence and are not reopened by this note.
+
+**The machinery protects the play. Its value is measured by what the conjunction can discover and make, not by how long the conversation remains open.**
+
+## Source record
+
+- [Sylva Chronicle, turn 27 closure commit](https://github.com/bonoj/Abyss/blob/9cb9748deba1d84e393466ccc9c6d76330435ac5/shell/codex/sylva/CHRONICLE.md) — turns 18–27 and UTC witnesses.
+- [Timing sidecar](https://github.com/bonoj/Abyss/blob/d20ad31a71b8595619192cd0d3fda1c0acf599a5/shell/codex/sylva/TURN_TIMING.md) — original timing questions and retirement.
+- [Original five-stage specification](https://github.com/bonoj/Abyss/blob/main/shell/codex/sylva/TURN27_CAMPAIGN.md).
+- [Pilot authorization checkpoint](https://github.com/bonoj/Abyss/commit/241a25f80c28366f7149670afadac1a89a958f5f); [partial fleet implementation](https://github.com/bonoj/Abyss/commit/86bc0aec209be870703162441c47432466c1630a).
+- [Retired pilot status](https://github.com/bonoj/Abyss/blob/29b3bd1dae511c3cce4a8c542bb494e9ab5acac8/shell/codex/sylva/TURN27_STATUS.json).
+- [Fleet evidence index](https://github.com/bonoj/Abyss/blob/b26f0482f52147a273c152c71a634734278e252c/shell/codex/sylva/fleet-v1.json) — shard identities, source blobs, fixtures, results and replay method.
+- [Matched experiment source](https://github.com/bonoj/Abyss/blob/e5b5780067988e605c462c2caa0478d609740b1d/shell/codex/sylva/fleet-trial.mjs).
+- [Shell source publication run](https://github.com/bonoj/Abyss/actions/runs/46923379916).
+- [Ordinary handoff, turn 27 closed](https://github.com/bonoj/Abyss/blob/c2de18320a423492172fdc73cba23ab698440584/shell/codex/sylva/README.md).
+- Human/model conversation on December 2, 2026: original pilot authorization, two terminal responses, retirement instruction, ordinary arrow, 25-minute observation and retrospective discussion. Conversation evidence is attributed as such rather than represented as independently instrumented telemetry.
