@@ -96,3 +96,59 @@ The report and source identities are preserved in the fleet evidence index. Ever
 
 The completed Shell source workflow included packaging, syntax and public-entry checks. No new visual mount was added; independent browser execution and individual report publication runs were not verified. A committed artifact and a verified live browser experience are different levels of evidence.
 
+## 6. Where the 25 minutes went
+
+The following intervals use actual recorded boundary timestamps. They include computation, reasoning between calls, connector transport and persistence; they are not CPU or model-token measurements.
+
+| Boundary | UTC | Interval from preceding boundary |
+|---|---|---:|
+| First witness | 16:09:42.434 | — |
+| Reference A computation begins | 16:16:21.665 | 399.231 s |
+| Reference A computation ends | 16:17:23.944 | 62.279 s |
+| Shifted A computation begins | 16:18:04.449 | 40.505 s |
+| Shifted A computation ends | 16:19:09.209 | 64.760 s |
+| Reference B computation begins | 16:19:37.969 | 28.760 s |
+| Reference B computation ends | 16:21:10.928 | 92.959 s |
+| Shifted B computation begins | 16:21:29.930 | 19.002 s |
+| Shifted B computation ends | 16:23:02.770 | 92.840 s |
+| Reference A replay begins | 16:23:38.684 | 35.914 s |
+| Reference A replay ends | 16:24:43.851 | 65.167 s |
+| Shifted A replay begins | 16:24:55.079 | 11.228 s |
+| Shifted A replay ends | 16:26:01.711 | 66.632 s |
+| Reference B replay begins | 16:26:15.699 | 13.988 s |
+| Reference B replay ends | 16:27:51.713 | 96.014 s |
+| Shifted B replay begins | 16:28:02.606 | 10.893 s |
+| Shifted B replay ends | 16:29:39.969 | 97.363 s |
+| Evidence index verified | 16:32:11.060 | 151.091 s |
+| Pre-close | 16:34:39.724 | 148.664 s |
+
+Four broad phases: preparation, source changes and fixtures (399.231 s); primary batches including intervals between them (401.105 s); transition and exact replays (397.199 s); indexing and closure preparation (299.755 s). These sum to the measured interval. Pure measured primary-batch execution spans sum to 312.838 s, and replay spans to 325.176 s. Their combined 638.014 s is about 42.6% of the observed interval; the remainder is not necessarily overhead or idle time because other useful work took place outside those spans.
+
+The pre-close timestamp excludes the final documentation writes/readbacks and response delivery. There is no evidence for an exact model inference duration, internal token count, accelerator occupancy, or tool cost. The earlier conversational estimate of 16 commits was incorrect for the ordinary turn as recorded: 18 successful write operations are visible, including six placeholder initializations (fleet trial, four shards, index), leaving 12 substantive update commits. This excludes the earlier pilot commits. Commit totals depend on whether initialization commits and earlier pilot changes are included. The important metric is the verified work product, not commit volume.
+
+## 7. Competing explanations
+
+**H1 — Checkpoint salience.** The elaborate campaign may have made intermediate write success disproportionately salient as a stopping condition. Both failed responses ended at precisely such boundaries. This is compatible with the evidence, not a verified description of model internals.
+
+**H2 — Scientific objective versus procedural framing.** A coherent question invites successive actions that each answer part of it: implement, test, compare, challenge, synthesize. A long administrative sequence can encourage reporting progress rather than resolving the underlying question. The ordinary turn was framed around plural transport rather than around the execution apparatus.
+
+**H3 — Bounded tool partitioning.** The ordinary turn naturally decomposed into four primary shards and four replays. One dependency-loading call exceeded the tool-call-count limit and was replaced by smaller, explicit dependency batches. That recovery produced a useful rhythm and avoided a single oversized execution. This is normal tool use within observed limits, not circumvention of usage constraints.
+
+**H4 — Preexisting work and changed workload.** The successful turn inherited the pilot's partial kernel and its carefully designed primary matrix. It also had a smaller acceptance target than the original five-stage campaign. Thus the pilot's specification and implementation may have materially enabled the later success. The result cannot isolate the effect of removing the campaign.
+
+**H5 — Platform, effort and context variability.** The two ordinary successes and the pilot failures might differ in model configuration, available tool behavior, context history, runtime or scheduling. Actual effort for turn 27 was not independently recorded. The sample is too small and confounded to distinguish these effects.
+
+**H6 — Visibility rather than computation.** The turn 26 incident shows that remote persistence and client-visible completion can diverge. A long display timer alone cannot establish sustained active work. Conversely, repeated remote writes and bounded simulation batches across turn 27 demonstrate genuine progress throughout substantial portions of the interval. They do not establish how the client influences it.
+
+The evidence favors treating the successful ordinary protocol as sufficient in at least these instances. It does not establish that formal specifications are intrinsically harmful, that Work mode is equivalent to ordinary chat, or that the client has no causal influence.
+
+## 8. Was it a good turn?
+
+Yes, judged against the scientific objective rather than against elapsed time.
+
+It changed our understanding of the modeled system, produced a small effective configuration, preserved historical behavior, exposed an ecological tradeoff, and made its output independently replayable. The human did not have to shepherd individual experiment batches. A subsequent cold boot can resume from the findings rather than reconstructing them from conversation.
+
+The independent replays were costly in elapsed time but worthwhile: they tested reproducibility from persisted source rather than trusting a transient result. Final synthesis and durable closure also have genuine value because a future turn must recover the experiment accurately. Nevertheless, the note distinguishes work needed for scientific confidence from bookkeeping that could be simplified. The apparatus should earn its complexity.
+
+There is no evidence that 25 minutes is an optimum, that a shorter turn would be inferior, or that a longer turn would yield more value. A quick decisive experiment may be an excellent turn. A long stalled turn may be a failure.
+
